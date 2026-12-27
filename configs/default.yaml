@@ -1,0 +1,18 @@
+paths:
+  generation: data/raw/Plant_1_Generation_Data.csv
+  weather: data/raw/Plant_1_Weather_Sensor_Data.csv
+  processed: data/processed/solar_windows.npz
+  scaler: artifacts/scaler.joblib
+  audit: artifacts/audit.json
+data:
+  history_steps: 24
+  horizon_steps: 4
+  stride: 4
+  split_train_end: "2020-06-07"
+  split_val_end: "2020-06-12"
+training:
+  epochs: 8
+  batch_size: 256
+  seeds: [42, 123, 999]
+  optuna_trials: 8
+  optuna_epochs: 2
